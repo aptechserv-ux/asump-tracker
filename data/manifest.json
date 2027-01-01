@@ -1,5 +1,5 @@
 {
-  "lastSync": "2027-01-01T18:38:05.852Z",
+  "lastSync": "2027-01-01T20:38:11.220Z",
   "projectCount": 23,
   "projects": [
     {
@@ -11,7 +11,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:35.775Z"
+      "lastSynced": "2027-01-01T20:37:36.538Z"
     },
     {
       "projectId": "CCTV",
@@ -22,7 +22,7 @@
       "totalTenderValue": 544220660,
       "bidCount": 6,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:37.046Z"
+      "lastSynced": "2027-01-01T20:37:37.985Z"
     },
     {
       "projectId": "KAVACH",
@@ -33,7 +33,7 @@
       "totalTenderValue": 100000000,
       "bidCount": 1,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:38.442Z"
+      "lastSynced": "2027-01-01T20:37:39.511Z"
     },
     {
       "projectId": "ICDSO",
@@ -44,7 +44,7 @@
       "totalTenderValue": 92100000,
       "bidCount": 1,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:39.869Z"
+      "lastSynced": "2027-01-01T20:37:40.907Z"
     },
     {
       "projectId": "UECCR",
@@ -55,7 +55,7 @@
       "totalTenderValue": 93000000,
       "bidCount": 2,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:41.111Z"
+      "lastSynced": "2027-01-01T20:37:42.301Z"
     },
     {
       "projectId": "CAD",
@@ -66,7 +66,7 @@
       "totalTenderValue": 94414000,
       "bidCount": 1,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:42.600Z"
+      "lastSynced": "2027-01-01T20:37:43.975Z"
     },
     {
       "projectId": "STRIKE",
@@ -77,7 +77,7 @@
       "totalTenderValue": 68084802,
       "bidCount": 10,
       "finalizedBidCount": 1,
-      "lastSynced": "2027-01-01T18:37:43.934Z"
+      "lastSynced": "2027-01-01T20:37:46.242Z"
     },
     {
       "projectId": "PRAHAR",
@@ -88,7 +88,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:45.276Z"
+      "lastSynced": "2027-01-01T20:37:47.609Z"
     },
     {
       "projectId": "MOSAIC",
@@ -99,7 +99,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:46.568Z"
+      "lastSynced": "2027-01-01T20:37:49.352Z"
     },
     {
       "projectId": "CDMP",
@@ -110,7 +110,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:47.783Z"
+      "lastSynced": "2027-01-01T20:37:51.074Z"
     },
     {
       "projectId": "SAMUDRARAKSHA",
@@ -121,7 +121,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:48.919Z"
+      "lastSynced": "2027-01-01T20:37:52.486Z"
     },
     {
       "projectId": "TRACE",
@@ -132,7 +132,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:50.091Z"
+      "lastSynced": "2027-01-01T20:37:53.961Z"
     },
     {
       "projectId": "SENTINEL2",
@@ -143,7 +143,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:51.387Z"
+      "lastSynced": "2027-01-01T20:37:55.548Z"
     },
     {
       "projectId": "DRUSTI",
@@ -154,7 +154,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:52.677Z"
+      "lastSynced": "2027-01-01T20:37:56.972Z"
     },
     {
       "projectId": "GRPSURV",
@@ -165,7 +165,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:54.562Z"
+      "lastSynced": "2027-01-01T20:37:58.638Z"
     },
     {
       "projectId": "CCTVFORENSIC",
@@ -176,7 +176,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:55.887Z"
+      "lastSynced": "2027-01-01T20:37:59.953Z"
     },
     {
       "projectId": "MCPVIP",
@@ -187,7 +187,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:57.176Z"
+      "lastSynced": "2027-01-01T20:38:01.287Z"
     },
     {
       "projectId": "SAARATHI2",
@@ -198,7 +198,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:58.331Z"
+      "lastSynced": "2027-01-01T20:38:02.759Z"
     },
     {
       "projectId": "SENTINELCL",
@@ -209,7 +209,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:37:59.578Z"
+      "lastSynced": "2027-01-01T20:38:04.100Z"
     },
     {
       "projectId": "ELITE",
@@ -220,7 +220,7 @@
       "totalTenderValue": 19145000,
       "bidCount": 8,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:38:00.865Z"
+      "lastSynced": "2027-01-01T20:38:05.640Z"
     },
     {
       "projectId": "PRISM",
@@ -231,7 +231,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:38:02.152Z"
+      "lastSynced": "2027-01-01T20:38:07.063Z"
     },
     {
       "projectId": "AMMOTRAIN",
@@ -242,7 +242,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:38:03.358Z"
+      "lastSynced": "2027-01-01T20:38:08.463Z"
     },
     {
       "projectId": "SPLABS",
@@ -253,7 +253,7 @@
       "totalTenderValue": 0,
       "bidCount": 0,
       "finalizedBidCount": 0,
-      "lastSynced": "2027-01-01T18:38:04.686Z"
+      "lastSynced": "2027-01-01T20:38:09.918Z"
     }
   ]
 }
